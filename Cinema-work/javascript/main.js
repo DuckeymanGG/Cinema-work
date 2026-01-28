@@ -43,7 +43,7 @@ async function fetchTrendingMovies() {
 
   try {
     const response = await fetch(
-      `${BASE_URL}/trending/movie/week?api_key=${API_KEY}`
+      `${BASE_URL}/trending/movie/week?api_key=${API_KEY}`,
     );
     const data = await response.json();
 
@@ -84,3 +84,15 @@ async function fetchTrendingMovies() {
 
 // Load movies when page loads
 fetchTrendingMovies();
+
+/* Observe auth state */
+onAuthChanged(async (user) => {
+  console.log("Auth state changed");
+  currentUser = user;
+  if (user) {
+    //Hàm hiển thị phim
+    render();
+  } else {
+    window.location.href = "./pages/login.html";
+  }
+});

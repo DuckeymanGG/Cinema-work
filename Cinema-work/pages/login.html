@@ -57,6 +57,7 @@
           <div class="form-group d-flex align-items-center rounded-sm mb-4">
             <span class="icon"><i class="fa-light fa-envelope"></i></span>
             <input
+              id="authEmail"
               type="email"
               class="form-control inp-email"
               placeholder="Email"
@@ -66,6 +67,7 @@
           <div class="form-group d-flex align-items-center rounded-sm mb-4">
             <span class="icon"><i class="fa-light fa-lock"></i></span>
             <input
+              id="authPassword"
               type="password"
               class="form-control inp-pwd"
               placeholder="Password"
@@ -74,7 +76,11 @@
           </div>
 
           <div class="">
-            <button type="submit" class="form-control btn btn-danger">
+            <button
+              type="submit"
+              class="form-control btn btn-danger"
+              id="btnSignIn"
+            >
               Đăng nhập
             </button>
             <div
@@ -91,8 +97,9 @@
         </form>
       </div>
     </div>
-
-    <script src="../javascript/firebaseConfig.js"></script>
+    <script type="module" src="../javascript/login.js"></script>
+    <script type="module" src="../javascript/firebaseConfig.js"></script>
+    <script type="module" src="../services/auth.js"></script>
 
     <!-- Boostrap 5 JS -->
     <script

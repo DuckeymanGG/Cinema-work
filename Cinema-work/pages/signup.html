@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -53,6 +53,7 @@
           <div class="form-group d-flex align-items-center rounded-sm mb-4">
             <span class="icon"><i class="fa-light fa-user"></i></span>
             <input
+              id="username"
               type="text"
               class="form-control inp-username"
               placeholder="Name"
@@ -62,6 +63,7 @@
           <div class="form-group d-flex align-items-center rounded-sm mb-4">
             <span class="icon"><i class="fa-light fa-envelope"></i></span>
             <input
+              id="authEmail"
               type="email"
               class="form-control inp-email"
               placeholder="Email"
@@ -71,6 +73,7 @@
           <div class="form-group d-flex align-items-center rounded-sm mb-4">
             <span class="icon"><i class="fa-light fa-lock"></i></span>
             <input
+              id="authPassword"
               type="password"
               class="form-control inp-pwd"
               placeholder="Password"
@@ -80,6 +83,7 @@
           <div class="form-group d-flex align-items-center rounded-sm mb-4">
             <span class="icon"><i class="fa-light fa-lock"></i></span>
             <input
+              id="confirmPassword"
               type="password"
               class="form-control inp-cf-pw"
               placeholder="Confirm password"
@@ -110,7 +114,8 @@
     <script>
       let userSession = JSON.parse(localStorage.getItem("user_session"));
     </script>
-    <script src="../js/config.js"></script>
-    <script type="module" src="../js/register.js"></script>
+    <script type="module" src="../javascript/firebaseConfig.js"></script>
+    <script type="module" src="../services/auth.js"></script>
+    <script type="module" src="../javascript/signup.js"></script>
   </body>
 </html>
