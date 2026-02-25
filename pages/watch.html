@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>StreamFlix - Film Details</title>
+    <link rel="stylesheet" href="../css/watch.css" />
+  </head>
+  <body>
+    <!-- Video Player Modal -->
+    <div class="video-modal" id="videoModal">
+      <div class="video-container">
+        <div class="video-header">
+          <div class="video-title" id="videoTitle">Now Playing</div>
+          <button class="close-btn" id="closeVideo">&times;</button>
+        </div>
+        <div class="video-player" id="videoPlayer">
+          <div class="video-placeholder">
+            <div class="play-icon">▶</div>
+            <div class="video-message">Movie Player</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Header -->
+    <header id="header">
+      <nav>
+        <div class="logo">STREAMFLIX</div>
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#movies">Movies</a></li>
+          <li><a href="#settings">Settings</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <div class="loading" id="loading">
+      <div class="spinner"></div>
+      <span>Loading...</span>
+    </div>
+
+    <div id="app" style="display: none"></div>
+
+    <script src="../javascript/firebaseConfig.js"></script>
+    <script type="module" src="../javascript/watch.js"></script>
+  </body>
+</html>
